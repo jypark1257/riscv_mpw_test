@@ -1,0 +1,49 @@
+<testsuites name="results">
+  <testsuite name="all" package="all">
+    <property name="random_seed" value="1756454730" />
+    <testcase name="rvtest_add" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="23" time="0.28882384300231934" sim_time_ns="12415.001" ratio_time="42984.68184255932" />
+    <testcase name="rvtest_sub" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="154" time="0.25654077529907227" sim_time_ns="12415.001" ratio_time="48393.87027472236" />
+    <testcase name="rvtest_xor" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="290" time="0.2826700210571289" sim_time_ns="12735.000999999997" ratio_time="45052.53493940977" />
+    <testcase name="rvtest_or" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="424" time="0.2792830467224121" sim_time_ns="12735.001000000004" ratio_time="45598.90458606214" />
+    <testcase name="rvtest_and" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="558" time="0.27063918113708496" sim_time_ns="12735.000999999997" ratio_time="47055.274652007705" />
+    <testcase name="rvtest_sll" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="692" time="0.2758810520172119" sim_time_ns="12895.000999999997" ratio_time="46741.16219911867" />
+    <testcase name="rvtest_srl" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="826" time="0.2802920341491699" sim_time_ns="13055.001000000004" ratio_time="46576.42533305888" />
+    <testcase name="rvtest_slt" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="960" time="0.25906920433044434" sim_time_ns="12415.001000000004" ratio_time="47921.56224081576" />
+    <testcase name="rvtest_sltu" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="1094" time="0.2785370349884033" sim_time_ns="12415.001000000004" ratio_time="44572.17332164426" />
+    <testcase name="rvtest_addi" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="1228" time="0.2398984432220459" sim_time_ns="11455.00099999999" ratio_time="47749.37613662393" />
+    <testcase name="rvtest_xori" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="1362" time="0.2528407573699951" sim_time_ns="11295.001000000004" ratio_time="44672.3903119442" />
+    <testcase name="rvtest_ori" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="1496" time="0.25694823265075684" sim_time_ns="11295.00099999999" ratio_time="43958.27472124362" />
+    <testcase name="rvtest_andi" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="1630" time="0.23134160041809082" sim_time_ns="11135.001000000018" ratio_time="48132.28999832434" />
+    <testcase name="rvtest_slli" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="1764" time="0.23660802841186523" sim_time_ns="11615.00099999999" ratio_time="49089.631818332375" />
+    <testcase name="rvtest_srli" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="1898" time="0.23539137840270996" sim_time_ns="11615.001000000018" ratio_time="49343.35776788289" />
+    <testcase name="rvtest_srai" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="2032" time="0.2339341640472412" sim_time_ns="11615.00099999999" ratio_time="49650.72565311336" />
+    <testcase name="rvtest_slti" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="2166" time="0.22866582870483398" sim_time_ns="11455.00099999999" ratio_time="50094.940135486155" />
+    <testcase name="rvtest_sltiu" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="2300" time="0.22668218612670898" sim_time_ns="11455.001000000018" ratio_time="50533.30919261999" />
+    <testcase name="rvtest_lb" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="2434" time="1.0621497631072998" sim_time_ns="51005.00099999996" ratio_time="48020.53605960967" />
+    <testcase name="rvtest_lh" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="2568" time="1.072847604751587" sim_time_ns="51005.00100000005" ratio_time="47541.70189139773" />
+    <testcase name="rvtest_lw" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="2702" time="1.0819289684295654" sim_time_ns="51005.00099999999" ratio_time="47142.652141049926" />
+    <testcase name="rvtest_lbu" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="2836" time="1.0795552730560303" sim_time_ns="51005.00099999999" ratio_time="47246.30806129439" />
+    <testcase name="rvtest_lhu" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="2970" time="1.0977518558502197" sim_time_ns="51005.00099999999" ratio_time="46463.14258380015" />
+    <testcase name="rvtest_sb" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="3104" time="1.119248628616333" sim_time_ns="51005.00099999999" ratio_time="45570.751391542675" />
+    <testcase name="rvtest_sh" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="3238" time="1.1074869632720947" sim_time_ns="51045.00100000005" ratio_time="46090.836906275144" />
+    <testcase name="rvtest_sw" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="3372" time="1.1331372261047363" sim_time_ns="51085.00099999993" ratio_time="45082.80182057855" />
+    <testcase name="rvtest_beq" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="3506" time="0.2298898696899414" sim_time_ns="11455.001000000047" ratio_time="49828.21128851703" />
+    <testcase name="rvtest_bne" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="3640" time="0.23255491256713867" sim_time_ns="11455.001000000047" ratio_time="49257.18779083192" />
+    <testcase name="rvtest_blt" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="3774" time="0.23008275032043457" sim_time_ns="11455.000999999931" ratio_time="49786.43980935831" />
+    <testcase name="rvtest_bge" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="3908" time="0.23553967475891113" sim_time_ns="11615.001000000047" ratio_time="49312.29106896192" />
+    <testcase name="rvtest_bltu" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="4042" time="0.23827552795410156" sim_time_ns="11615.000999999931" ratio_time="48746.09280998971" />
+    <testcase name="rvtest_bgeu" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="4176" time="0.2447032928466797" sim_time_ns="11935.001000000047" ratio_time="48773.35675036459" />
+    <testcase name="rvtest_jal" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="4310" time="0.20140719413757324" sim_time_ns="10495.001000000047" ratio_time="52108.372021861986" />
+    <testcase name="rvtest_jalr" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="4444" time="0.2127535343170166" sim_time_ns="10815.000999999931" ratio_time="50833.472800902455" />
+    <testcase name="rvtest_lui" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="4578" time="0.20061182975769043" sim_time_ns="10495.001000000047" ratio_time="52314.965735951184" />
+    <testcase name="rvtest_auipc" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="4712" time="0.20477795600891113" sim_time_ns="10485.000999999931" ratio_time="51201.805137383366" />
+    <testcase name="rvtest_mul" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="4849" time="0.26163625717163086" sim_time_ns="12575.001000000047" ratio_time="48062.91427625403" />
+    <testcase name="rvtest_mulh" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="4983" time="0.26603221893310547" sim_time_ns="12735.000999999931" ratio_time="47870.14539469064" />
+    <testcase name="rvtest_mulhsu" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="5117" time="0.2677772045135498" sim_time_ns="12735.001000000047" ratio_time="47558.19683432255" />
+    <testcase name="rvtest_mulhu" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="5251" time="0.26257753372192383" sim_time_ns="12735.001000000047" ratio_time="48499.9642562213" />
+    <testcase name="rvtest_div" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="5385" time="0.21065855026245117" sim_time_ns="10815.000999999931" ratio_time="51339.00801332748" />
+    <testcase name="rvtest_divu" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="5519" time="0.20821905136108398" sim_time_ns="10815.001000000047" ratio_time="51940.49693966363" />
+    <testcase name="rvtest_rem" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="5653" time="0.2101907730102539" sim_time_ns="10655.000999999931" ratio_time="50692.04916754428" />
+    <testcase name="rvtest_remu" classname="test_asm" file="/home/jiyong/riscv_mpw_test/sim/asm_sim/test_asm.py" lineno="5787" time="0.20758819580078125" sim_time_ns="10655.001000000047" ratio_time="51327.58613223588" />
+  </testsuite>
+</testsuites>
