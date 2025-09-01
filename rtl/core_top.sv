@@ -2,7 +2,6 @@
 module core_top #(
     parameter bit FPGA          = 0,
     parameter XLEN              = 32,
-    parameter NUM_STAGE         = 2,
     parameter RESET_PC          = 32'h1000_0000
 ) (
     input                       clk_i,
@@ -468,7 +467,7 @@ module core_top #(
         // IMEM
         imem #(
             .MEM_DEPTH              (4096),
-            .MEM_ADDR_WIDTH         (12)
+            .MEM_ADDR_WIDTH         (14)
         ) imem_0 (
             .i_clk                  (clk_i),
 
@@ -483,7 +482,7 @@ module core_top #(
         // DMEM
         dmem #(
             .MEM_DEPTH              (4096),
-            .MEM_ADDR_WIDTH         (12)
+            .MEM_ADDR_WIDTH         (14)
         ) dmem_0 (
             .i_clk                  (clk_i),
 

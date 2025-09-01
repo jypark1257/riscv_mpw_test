@@ -2,8 +2,6 @@
 module mpw_top #(
     parameter bit FPGA           = 0,
     parameter XLEN              = 32,
-	parameter NUM_STAGE         = 11,
-    parameter CPU_CLOCK_FREQ    = 100_000_000,
     parameter RESET_PC          = 32'h1000_0000
 ) (
     input                       CLK,
@@ -72,7 +70,6 @@ module mpw_top #(
 
     core_top #(
         .FPGA(FPGA),
-		.NUM_STAGE(2),
         .RESET_PC(RESET_PC)
     ) core_u (
         .clk_i(CLK),
